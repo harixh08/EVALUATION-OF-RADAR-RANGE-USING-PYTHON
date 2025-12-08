@@ -65,12 +65,11 @@ plt.xlabel("Pm (W)"); plt.ylabel("Rmax (m)")
 
 plt.show()
 ~~~
-### Tabulation
-
 
 
 ### Output
 
+![WhatsApp Image 2025-12-08 at 9 49 55 PM](https://github.com/user-attachments/assets/d3198e68-2e94-485d-b6f6-982435b5eac7)
 
 
 
